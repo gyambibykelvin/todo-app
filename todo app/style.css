@@ -1,0 +1,132 @@
+/* General reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+background:linear-gradient(135deg,#1e3c72,#2a5298),
+radial-gradient(circle at top,#ffffff22,transparent);
+    line-height: 1.6;
+}
+
+.container{
+    border: 1px solid white;
+    padding: 50px;
+    border-radius: 12px;
+    background-color: white;
+
+}
+
+.todo-app h2{
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#task-input{
+    padding: 10px;
+    border-radius: 12px;
+    width: 200px;
+    height: 40px;
+    border: 1px solid #ccc;
+    outline: none;
+
+}
+
+#task-input::placeholder{
+    font-weight: bold;
+}
+
+#add-task-btn{
+    border-radius: 50%;
+    font-size: 22px;
+    margin-left: 10px;
+    padding: 5px;
+    background-color: rgb(139, 233, 95);
+    cursor: pointer;
+}
+
+#add-task-btn:hover{
+    background-color: rgb(171, 221, 111);
+    cursor: pointer;
+}
+
+#todo-list li{
+    list-style-type: none;
+    margin-top: 20px;
+    font-size: 20px;
+    margin-left: 10px;
+}
+
+#empty-state{
+    text-align: center;
+    color: #777;
+    margin-top: 30px;
+    font-style: italic;
+}
+
+#empty-state svg{
+    display:block;
+    margin:0 auto 10px;
+}
+
+.hidden {
+    display: none;
+}
+
+
+
+.btn-complete {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    margin-left: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-complete:hover {
+    background: #3c8c40;
+}
+
+.btn-delete {
+    background: #e53935;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    margin-left: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-delete:hover {
+    background: #b71c1c;
+}
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Mobile responsive */
+@media screen and (max-width: 400px) {
+    #add-task-btn{
+        border-radius: 12px;
+        width: 200px;
+        margin: 20px 0 10px 0;
+    }
+
+}
+
